@@ -1,0 +1,72 @@
+2026-06-22 10:24:44,734 [INFO] pdfscan_core: Structured logging initialized.
+2026-06-22 10:24:44,735 [INFO] pdfscan_core: Rate limiting initialized.
+2026-06-22 10:24:44,735 [INFO] pdfscan_core: CORS configuration set up with origins: ['*']
+2026-06-22 10:24:44,736 [INFO] pdfscan_core.cleanup: Starting cleanup of old files in test_uploads...
+2026-06-22 10:24:44,736 [INFO] pdfscan_core.cleanup: Uploads cleanup completed. Total files deleted: 0
+2026-06-22 10:24:44,740 [INFO] pdfscan_core: Application routes registered.
+2026-06-22 10:24:44,807 [INFO] pdfscan_core: Structured logging initialized.
+2026-06-22 10:24:44,807 [INFO] pdfscan_core: Rate limiting initialized.
+2026-06-22 10:24:44,807 [INFO] pdfscan_core: CORS configuration set up with origins: ['*']
+2026-06-22 10:24:44,808 [INFO] pdfscan_core.cleanup: Starting cleanup of old files in test_uploads...
+2026-06-22 10:24:44,808 [INFO] pdfscan_core.cleanup: Uploads cleanup completed. Total files deleted: 0
+2026-06-22 10:24:44,810 [INFO] pdfscan_core: Application routes registered.
+2026-06-22 10:24:44,815 [INFO] pdfscan_core: Structured logging initialized.
+2026-06-22 10:24:44,815 [INFO] pdfscan_core: Rate limiting initialized.
+2026-06-22 10:24:44,815 [INFO] pdfscan_core: CORS configuration set up with origins: ['*']
+2026-06-22 10:24:44,815 [INFO] pdfscan_core.cleanup: Starting cleanup of old files in test_uploads...
+2026-06-22 10:24:44,816 [INFO] pdfscan_core.cleanup: Uploads cleanup completed. Total files deleted: 0
+2026-06-22 10:24:44,817 [INFO] pdfscan_core: Application routes registered.
+2026-06-22 10:24:44,822 [INFO] pdfscan_core: Structured logging initialized.
+2026-06-22 10:24:44,822 [INFO] pdfscan_core: Rate limiting initialized.
+2026-06-22 10:24:44,822 [INFO] pdfscan_core: CORS configuration set up with origins: ['*']
+2026-06-22 10:24:44,822 [INFO] pdfscan_core.cleanup: Starting cleanup of old files in test_uploads...
+2026-06-22 10:24:44,823 [INFO] pdfscan_core.cleanup: Uploads cleanup completed. Total files deleted: 0
+2026-06-22 10:24:44,824 [INFO] pdfscan_core: Application routes registered.
+2026-06-22 10:24:44,829 [INFO] pdfscan_core: Structured logging initialized.
+2026-06-22 10:24:44,829 [INFO] pdfscan_core: Rate limiting initialized.
+2026-06-22 10:24:44,830 [INFO] pdfscan_core: CORS configuration set up with origins: ['*']
+2026-06-22 10:24:44,830 [INFO] pdfscan_core.cleanup: Starting cleanup of old files in test_uploads...
+2026-06-22 10:24:44,830 [INFO] pdfscan_core.cleanup: Uploads cleanup completed. Total files deleted: 0
+2026-06-22 10:24:44,831 [INFO] pdfscan_core: Application routes registered.
+2026-06-22 10:24:44,835 [INFO] pdfscan_core: Structured logging initialized.
+2026-06-22 10:24:44,835 [INFO] pdfscan_core: Rate limiting initialized.
+2026-06-22 10:24:44,836 [INFO] pdfscan_core: CORS configuration set up with origins: ['*']
+2026-06-22 10:24:44,836 [INFO] pdfscan_core.cleanup: Starting cleanup of old files in test_uploads...
+2026-06-22 10:24:44,836 [INFO] pdfscan_core.cleanup: Uploads cleanup completed. Total files deleted: 0
+2026-06-22 10:24:44,837 [INFO] pdfscan_core: Application routes registered.
+2026-06-22 10:27:01,779 [INFO] pdfscan_core: Structured logging initialized.
+2026-06-22 10:27:01,781 [INFO] pdfscan_core: Rate limiting initialized.
+2026-06-22 10:27:01,781 [INFO] pdfscan_core: CORS configuration set up with origins: ['*']
+2026-06-22 10:27:01,781 [INFO] pdfscan_core.cleanup: Starting cleanup of old files in test_uploads...
+2026-06-22 10:27:01,781 [INFO] pdfscan_core.cleanup: Uploads cleanup completed. Total files deleted: 0
+2026-06-22 10:27:01,785 [INFO] pdfscan_core: Application routes registered.
+2026-06-22 10:27:01,831 [INFO] pdfscan_core: Structured logging initialized.
+2026-06-22 10:27:01,844 [INFO] pdfscan_core: Rate limiting initialized.
+2026-06-22 10:27:01,844 [INFO] pdfscan_core: CORS configuration set up with origins: ['*']
+2026-06-22 10:27:01,844 [INFO] pdfscan_core.cleanup: Starting cleanup of old files in test_uploads...
+2026-06-22 10:27:01,844 [INFO] pdfscan_core.cleanup: Uploads cleanup completed. Total files deleted: 0
+2026-06-22 10:27:01,846 [INFO] pdfscan_core: Application routes registered.
+2026-06-22 10:27:01,850 [INFO] pdfscan_core: Structured logging initialized.
+2026-06-22 10:27:01,851 [INFO] pdfscan_core: Rate limiting initialized.
+2026-06-22 10:27:01,851 [INFO] pdfscan_core: CORS configuration set up with origins: ['*']
+2026-06-22 10:27:01,851 [INFO] pdfscan_core.cleanup: Starting cleanup of old files in test_uploads...
+2026-06-22 10:27:01,851 [INFO] pdfscan_core.cleanup: Uploads cleanup completed. Total files deleted: 0
+2026-06-22 10:27:01,853 [INFO] pdfscan_core: Application routes registered.
+2026-06-22 10:27:01,859 [INFO] pdfscan_core: Structured logging initialized.
+2026-06-22 10:27:01,859 [INFO] pdfscan_core: Rate limiting initialized.
+2026-06-22 10:27:01,859 [INFO] pdfscan_core: CORS configuration set up with origins: ['*']
+2026-06-22 10:27:01,860 [INFO] pdfscan_core.cleanup: Starting cleanup of old files in test_uploads...
+2026-06-22 10:27:01,860 [INFO] pdfscan_core.cleanup: Uploads cleanup completed. Total files deleted: 0
+2026-06-22 10:27:01,861 [INFO] pdfscan_core: Application routes registered.
+2026-06-22 10:27:01,865 [INFO] pdfscan_core: Structured logging initialized.
+2026-06-22 10:27:01,866 [INFO] pdfscan_core: Rate limiting initialized.
+2026-06-22 10:27:01,866 [INFO] pdfscan_core: CORS configuration set up with origins: ['*']
+2026-06-22 10:27:01,866 [INFO] pdfscan_core.cleanup: Starting cleanup of old files in test_uploads...
+2026-06-22 10:27:01,867 [INFO] pdfscan_core.cleanup: Uploads cleanup completed. Total files deleted: 0
+2026-06-22 10:27:01,868 [INFO] pdfscan_core: Application routes registered.
+2026-06-22 10:27:01,873 [INFO] pdfscan_core: Structured logging initialized.
+2026-06-22 10:27:01,873 [INFO] pdfscan_core: Rate limiting initialized.
+2026-06-22 10:27:01,873 [INFO] pdfscan_core: CORS configuration set up with origins: ['*']
+2026-06-22 10:27:01,874 [INFO] pdfscan_core.cleanup: Starting cleanup of old files in test_uploads...
+2026-06-22 10:27:01,874 [INFO] pdfscan_core.cleanup: Uploads cleanup completed. Total files deleted: 0
+2026-06-22 10:27:01,875 [INFO] pdfscan_core: Application routes registered.

@@ -1,0 +1,14 @@
+2026-06-22 10:34:14,618 [INFO] pdfscan_core: Structured logging initialized.
+2026-06-22 10:34:14,619 [INFO] pdfscan_core: Rate limiting initialized.
+2026-06-22 10:34:14,619 [INFO] pdfscan_core: CORS configuration set up with origins: ['http://localhost:5000', 'http://localhost:3000']
+2026-06-22 10:34:14,619 [INFO] pdfscan_core.cleanup: Starting cleanup of old files in uploads...
+2026-06-22 10:34:14,619 [INFO] pdfscan_core.cleanup: Uploads cleanup completed. Total files deleted: 0
+2026-06-22 10:34:14,628 [INFO] pdfscan_core: Application routes registered.
+2026-06-22 10:34:15,906 [INFO] werkzeug: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.17.7.244:5000
+2026-06-22 10:34:15,906 [INFO] werkzeug: [33mPress CTRL+C to quit[0m
+2026-06-22 10:34:38,738 [INFO] werkzeug: 127.0.0.1 - - [22/Jun/2026 10:34:38] "GET / HTTP/1.1" 200 -
+2026-06-22 10:34:38,931 [INFO] werkzeug: 127.0.0.1 - - [22/Jun/2026 10:34:38] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-06-22 10:35:34,436 [INFO] werkzeug: 127.0.0.1 - - [22/Jun/2026 10:35:34] "POST /api/analyze HTTP/1.1" 200 -
